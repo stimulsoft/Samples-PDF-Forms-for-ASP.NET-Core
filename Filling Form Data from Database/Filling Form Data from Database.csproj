@@ -5,7 +5,7 @@
     <RootNamespace>Filling_Form_Data_from_Database</RootNamespace>
   </PropertyGroup>
   <ItemGroup>
-    <PackageReference Include="MySqlConnector" Version="2.2.6" />
+    <PackageReference Include="MySqlConnector" Version="2.6.2" />
     <PackageReference Include="Stimulsoft.PDF.Forms" Version="2026.4.4" />
   </ItemGroup>
   <ItemGroup>
